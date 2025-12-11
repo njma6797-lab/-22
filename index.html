@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>متجر بيع حسابات ببجي وكروت سيارات</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<h1>متجر البيع والشراء</h1>
+
+<form id="mainForm">
+<label>نوع الخدمة:</label>
+<select id="service">
+<option>بيع حساب ببجي</option>
+<option>شراء حساب ببجي</option>
+<option>بيع كروت سيارات</option>
+<option>شراء كروت سيارات</option>
+<option>شحن شدات</option>
+</select>
+
+<label>الاسم:</label>
+<input type="text" id="name" required />
+
+<label>ID :</label>
+<input type="text" id="pid" required />
+
+<label>رقم الهاتف:</label>
+<input type="text" id="phone" required />
+
+<label>رفع سكرين الدفع:</label>
+<input type="file" id="proof" accept="image/*" capture="environment" />
+
+<button type="submit">إرسال</button>
+</form>
+
+<p id="msg"></p>
+
+<script src="script.js"></script>
+</body>
+</html>
